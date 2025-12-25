@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #e0e9e1;
+  color: #333;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 10%;
+  background: #222;
+}
+
+.logo {
+  color: #fff;
+}
+
+nav a {
+  color: #eef1ee;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 60px 10%;
+}
+
+.hero img {
+  width: 150px;
+  border-radius: 50%;
+}
+
+.hero span {
+  color: #445c37;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #2a9c39;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* Sections */
+.section {
+  padding: 60px 10%;
+}
+
+.section h2 {
+  margin-bottom: 20px;
+  color: #2f5434;
+}
+
+/* Skills */
+.skills span {
+  display: inline-block;
+  background: #eaf7ed;
+  padding: 10px 15px;
+  margin: 8px;
+  border-radius: 5px;
+}
+
+/* Projects */
+.projects {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 250px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: #fff;
+}
